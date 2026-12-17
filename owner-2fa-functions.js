@@ -8,7 +8,7 @@ const crypto = require("crypto");
 admin.initializeApp();
 const db = admin.firestore();
 
-const OWNER = "adminnegocio1923@gmail.com"; // igual que en config.js
+// igual que en config.js
 const SESSION_HOURS = 12;
 const CODE_MINUTES = 10;
 const GMAIL_USER = defineSecret("GMAIL_USER");
