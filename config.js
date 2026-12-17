@@ -3,8 +3,7 @@
 // ============================================================
 
 
-  ownerEmail: "adminnegocio1923@gmail.com",
-  
+
   ownerTwoFactor: false,
 
   restaurantName: "Sabor Express",
